@@ -1,0 +1,26 @@
+{
+	"name": "picross",
+	"version": "1.0.0",
+	"description": "",
+	"scripts": {
+		"dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+		"dev:backend": "npm run dev --prefix backend",
+		"dev:frontend": "npm run dev --prefix app",
+		"build": "npm run build --prefix app",
+		"scrape": "npm run build --prefix scraper",
+		"start:frontend": "npm run build --prefix app && npm run preview --prefix app",
+		"start:backend": "node backend/server.js",
+		"start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+		"postinstall": "(cd scraper && npm install) && (cd backend && npm install) && (cd app && npm install)"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs",
+	"dependencies": {
+		"concurrently": "^10.0.3"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.14"
+	}
+}

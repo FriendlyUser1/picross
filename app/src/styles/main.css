@@ -1,0 +1,23 @@
+.puzzleForm {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+* {
+	color: whitesmoke;
+}
+
+a {
+	color: whitesmoke;
+	text-decoration: none;
+}
+
+a:visited {
+	color: cornflowerblue;
+	text-decoration: none;
+}
+
+th {
+	user-select: none;
+}
